@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyKnowledgeBoard</string>
+    <string name="tagline">Knowledge. Within Reach.</string>
+    <string name="hero_subtitle">Access company policies, process guides, and essential documentation all in one place.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_manage">Manage</string>
+    <string name="nav_profile">Profile</string>
+    <string name="assistant_title">MyKnowledge Assistant</string>
+    <string name="assistant_greeting">Hello. I can answer questions regarding company policies and procedures. How can I help?</string>
+    <string name="assistant_fallback">I couldn\'t find any specific information regarding that in our active policies. Please try rephrasing your question or consult your manager.</string>
+    <string name="action_write_article">Write Article</string>
+    <string name="action_search_placeholder">Search the KnowledgeBase...</string>
+    <string name="empty_pinned">You have no pinned articles. Pin articles to access them quickly.</string>
+    <string name="empty_submissions">You haven\'t submitted any articles yet.</string>
+    <string name="empty_pending">No articles currently pending review.</string>
+</resources>

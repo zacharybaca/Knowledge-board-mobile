@@ -1,0 +1,6 @@
+{
+  "name": "MyKnowledgeBoard",
+  "description": "Multi-tenant internal knowledge base with role-based access, approval workflows, content freshness tracking, and an interactive knowledge assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
