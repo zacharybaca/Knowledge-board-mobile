@@ -25,12 +25,18 @@ class KnowledgeRepository(context: Context) {
             runCatching { json.decodeFromString<PersistedStore>(raw) }
                 .onSuccess { return it }
         }
-        return SeedData.createInitialStore().also { persist(it) }
+        return SeedData.createInitialStore().also { saveToPrefs(it) }
+    }
+
+    private fun saveToPrefs(updated: PersistedStore) {
+        runCatching {
+            prefs.edit().putString(KEY_STORE, json.encodeToString(updated)).apply()
+        }
     }
 
     private fun persist(updated: PersistedStore) {
         _store.value = updated
-        prefs.edit().putString(KEY_STORE, json.encodeToString(updated)).apply()
+        saveToPrefs(updated)
     }
 
     private fun updateStore(transform: (PersistedStore) -> PersistedStore) {
